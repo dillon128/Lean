@@ -1,0 +1,21 @@
+name = "Dillon"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["Dillon"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.26.0-rc2"
+
+[[require]]
+name = "Matroid"
+git = "https://github.com/apnelson1/Matroid"
+rev = "d48be86a10aea83d551cca974df67ffee077d8c7"
+
+[[lean_lib]]
+name = "Dillon"
